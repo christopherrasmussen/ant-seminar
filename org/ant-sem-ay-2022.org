@@ -21,7 +21,7 @@
 | Date   | Speaker                                             | Title                                                                       |
 |--------+-----------------------------------------------------+-----------------------------------------------------------------------------|
 | Feb 10 | Connor Cassady, University of Pennsylvania          |                                                                             |
-| Feb 24 | Lori Watson                                         |                                                                             |
+| Feb 24 | [[https://loridwatson.com][Lori Watson]], Trinity College                        |                                                                             |                                               
 | Mar 31 | [[https://www.alozano.clas.uconn.edu/][Álvaro Lozano-Robledo]], University of Connecticut    | [[#2023-03-31][The adelic image of a Galois representation attached to a CM elliptic curve]] |
 | Apr 14 | Jacob Tolman, Wesleyan University (PhD prelim talk) |                                                                             |
 | Apr 21 | [[http://www.business.uconn.edu/person/yaacov-kopeliovich/][Yaacov Kopeliovich]], University of Connecticut       | [[#2023-04-21][Hyperelliptic Mumford curves and \(p\)-adic \(\lambda\) functions]]           |
